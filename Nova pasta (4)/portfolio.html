@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio — LINO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="loader"><div class="loader__ring"></div></div>
+    <div class="cursor"></div>
+
+    <header class="site-header">
+      <div class="site-shell navbar">
+        <a href="index.html" class="brand">
+          <span>LINO DESIGN & MULTIMÍDIA</span>
+        </a>
+        <button class="nav-toggle" aria-label="Abrir menu"><i class="fa-solid fa-bars"></i></button>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="sobre.html">Sobre</a>
+          <a href="servicos.html">Serviços</a>
+          <a href="portfolio.html" class="active">Portfólio</a>
+          <a href="blog.html">Blog</a>
+          <a href="orcamento.html">Orçamento</a>
+          <a href="contato.html">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="site-shell">
+          <div class="breadcrumbs"><span>Home</span><span>/</span><span>Portfólio</span></div>
+          <div class="page-hero__content">
+            <div>
+              <h1>Portfólio com foco em identidade, presença e crescimento.</h1>
+              <p>Explora alguns dos projetos que ajudámos a tornar referências no mercado.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="site-shell">
+          <div class="filter-bar reveal">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="branding">Branding</button>
+            <button class="filter-btn" data-filter="web">Websites</button>
+            <button class="filter-btn" data-filter="social">Social</button>
+          </div>
+          <div class="portfolio-grid">
+            <article class="portfolio-card reveal" data-category="branding">
+              <div class="portfolio-card__thumb">NOVA</div>
+              <div class="meta"><span class="tag">Branding</span><span class="tag">Visual</span></div>
+              <h3>Nova Studio</h3>
+              <p>Identidade visual completa com posicionamento premium e execução editorial.</p>
+            </article>
+            <article class="portfolio-card reveal" data-category="web">
+              <div class="portfolio-card__thumb">AURA</div>
+              <div class="meta"><span class="tag">Website</span><span class="tag">E-commerce</span></div>
+              <h3>Aura Commerce</h3>
+              <p>Experiência digital elegante, focada na conversão e no storytelling.</p>
+            </article>
+            <article class="portfolio-card reveal" data-category="social">
+              <div class="portfolio-card__thumb">VOLT</div>
+              <div class="meta"><span class="tag">Social</span><span class="tag">Campanha</span></div>
+              <h3>Volt Labs</h3>
+              <p>Campanha visual para lançamento com forte presença em múltiplas plataformas.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="site-shell">
+        <div class="footer__top">
+            <styl>
+              <div class="footer__links"><a href="index.html">Home</a><a href="servicos.html">Serviços</a><a href="contato.html">Contato</a>
+              </div>
+            </styl>
+        </div>
+        <p style="margin-top: 1rem;">© <span data-year></span> LINO. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
